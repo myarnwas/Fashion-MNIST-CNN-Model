@@ -1,6 +1,6 @@
 # Fashion MNIST CNN Model
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/REPO_NAME/blob/main/NOTEBOOK_NAME.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Ydm3t8sB0AYtvIIqKJqWsI0oBZWZIhaI#scrollTo=aBK7DnVViLI6)
 
 ## Project Description
 This project implements a Convolutional Neural Network (CNN) to classify images from the **Fashion MNIST** dataset.  
